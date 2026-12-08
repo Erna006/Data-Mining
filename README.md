@@ -2,7 +2,7 @@
 
 Data Mining, Final Project (Classification)
 
-## Team
+## Team: Nasse
 - Sarsemkhan Yernazar
 - Zhaisanbay Kazybek
 - Shadi Yrysbek
